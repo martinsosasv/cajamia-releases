@@ -1,7 +1,7 @@
 {
-  "versionCode": 1002,
-  "version": "2.0.0-beta.2",
+  "versionCode": 1003,
+  "version": "2.1.0-beta.1",
   "mandatory": false,
-  "apkUrl": "https://github.com/martinsosasv/cajamia-releases/releases/download/v2.0.0-beta.2/2.0.0-beta.2.apk",
-  "changeLog": "Estabilización de licencias"
+  "apkUrl": "https://github.com/martinsosasv/cajamia-releases/releases/download/v2.1.0-beta.1/2.1.0-beta.1.apk",
+  "changeLog": "Pago dividido entre varios medios"
 }
