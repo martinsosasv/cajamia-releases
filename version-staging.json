@@ -1,7 +1,7 @@
 {
-  "versionCode": 1003,
-  "version": "2.1.0-beta.1",
+  "versionCode": 1004,
+  "version": "2.2.0-beta.1",
   "mandatory": false,
-  "apkUrl": "https://github.com/martinsosasv/cajamia-releases/releases/download/v2.1.0-beta.1/2.1.0-beta.1.apk",
-  "changeLog": "Pago dividido entre varios medios"
+  "apkUrl": "https://github.com/martinsosasv/cajamia-releases/releases/download/v2.2.0-beta.1/2.2.0-beta.1.apk",
+  "changeLog": "Cambiar el medio de pago desde el historial, filtros del historial, nombre de producto de hasta 21 caracteres, retiros en el arqueo y local / evento en el historial de cajas"
 }
